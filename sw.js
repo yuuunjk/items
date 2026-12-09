@@ -1,16 +1,17 @@
 /* 우리집 물건수첩 · items v1.1.0
    앱 껍데기만 캐시하고, 화면(navigation)은 항상 네트워크를 먼저 본다.
    → 새 버전을 올리면 다음에 열 때 바로 반영되고, 오프라인에서는 마지막 화면이 열린다.
-   v1.1.0 — 아이콘 교체·사진 자동 입력·매뉴얼·사용법 기록·시트 동기화 */
-const CACHE = 'items-v1.1.0';
+   v1.1.0 — 사진 자동 입력·매뉴얼·사용법 기록·시트 동기화
+   v1.1.0-r2 — 키치 아이콘 교체 + 코발트·로즈·버터 톤 UI */
+const CACHE = 'items-v1.1.0-r2';
 const ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './icon-192.png',
-  './icon-512.png',
-  './icon-maskable-512.png',
-  './apple-touch-icon.png'
+  './icon-192.png?v=3',
+  './icon-512.png?v=3',
+  './icon-maskable-512.png?v=3',
+  './apple-touch-icon.png?v=3'
 ];
 
 self.addEventListener('install', (e) => {
