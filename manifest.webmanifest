@@ -9,7 +9,6 @@
   "scope": "./",
   "display": "standalone",
   "display_override": ["standalone", "minimal-ui"],
-  "orientation": "any",
   "background_color": "#FFFDF9",
   "theme_color": "#FFFDF9",
   "categories": ["lifestyle", "productivity", "utilities"],
